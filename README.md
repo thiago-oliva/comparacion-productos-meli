@@ -54,6 +54,7 @@ El dashboard incluye:
 
 en terminal:
 pip install -r requirements.txt
+playwright install
 
 2️⃣ Agregar URLs en products.txt
 
